@@ -141,6 +141,36 @@ section{padding:6rem 3rem;transition:background 0.3s}
 .project-card.featured .project-img{height:auto;min-height:280px}
 .project-card.featured .project-body{padding:2rem}
 
+.carousel-wrap{position:relative;overflow:hidden;width:100%;height:100%}
+.carousel-slides{display:flex;height:100%;transition:transform 0.45s cubic-bezier(.4,0,.2,1)}
+.carousel-slide{min-width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
+.carousel-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(10,10,15,0.65);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,0.15);color:#fff;width:34px;height:34px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.1rem;z-index:3;transition:background 0.2s,border-color 0.2s;line-height:1}
+.carousel-btn:hover{background:rgba(108,99,255,0.6);border-color:var(--accent)}
+.carousel-btn.prev{left:12px}
+.carousel-btn.next{right:12px}
+.carousel-dots{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);display:flex;gap:6px;z-index:3}
+.carousel-dot{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.35);cursor:pointer;transition:background 0.2s,transform 0.2s}
+.carousel-dot.active{background:#fff;transform:scale(1.3)}
+.carousel-label{position:absolute;top:12px;left:12px;font-size:0.68rem;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,0.7);background:rgba(10,10,15,0.6);backdrop-filter:blur(6px);padding:0.25rem 0.65rem;border-radius:4px;z-index:3;pointer-events:none}
+.carousel-slide{cursor:zoom-in}
+.carousel-expand{position:absolute;bottom:12px;right:12px;background:rgba(10,10,15,0.6);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,0.15);color:rgba(255,255,255,0.8);font-size:0.75rem;padding:0.25rem 0.65rem;border-radius:4px;cursor:pointer;z-index:3;display:flex;align-items:center;gap:5px;transition:background 0.2s}
+.carousel-expand:hover{background:rgba(108,99,255,0.6)}
+
+.lightbox{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,0.94);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity 0.25s}
+.lightbox.open{opacity:1;pointer-events:all}
+.lb-img{max-width:88vw;max-height:86vh;border-radius:10px;object-fit:contain;box-shadow:0 0 80px rgba(0,0,0,0.8);transition:opacity 0.2s}
+.lb-close{position:absolute;top:18px;right:20px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.18);color:#fff;width:40px;height:40px;border-radius:50%;cursor:pointer;font-size:1.4rem;display:flex;align-items:center;justify-content:center;transition:background 0.2s;z-index:2}
+.lb-close:hover{background:rgba(255,101,132,0.45)}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.18);color:#fff;width:48px;height:48px;border-radius:50%;cursor:pointer;font-size:1.6rem;display:flex;align-items:center;justify-content:center;transition:background 0.2s;z-index:2;line-height:1}
+.lb-nav:hover{background:rgba(108,99,255,0.55)}
+.lb-prev{left:20px}
+.lb-next{right:20px}
+.lb-label{position:absolute;top:18px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,0.75);font-size:0.75rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;background:rgba(0,0,0,0.5);backdrop-filter:blur(6px);padding:0.3rem 1rem;border-radius:4px;white-space:nowrap}
+.lb-counter{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,0.45);font-size:0.8rem;letter-spacing:0.5px}
+.lb-dots{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);display:flex;gap:7px;margin-top:8px}
+.lb-dot{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,0.25);cursor:pointer;transition:background 0.2s,transform 0.2s}
+.lb-dot.active{background:#fff;transform:scale(1.25)}
+
 .contact-bg{background:var(--bg2)}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
 .contact-info p{color:var(--text2);font-weight:300;font-size:1rem;line-height:1.8;margin-bottom:2rem}
@@ -420,6 +450,49 @@ footer{padding:2.5rem 3rem;border-top:1px solid var(--border);display:flex;justi
         </div>
       </div>
     </div>
+    <div class="project-card featured">
+      <div class="project-img" style="padding:0;height:auto;min-height:320px">
+        <div class="carousel-wrap" id="resumepilot-carousel">
+          <div class="carousel-slides">
+            <img class="carousel-slide" src="assests/resumepilot-1.png" alt="Executive Insights"/>
+            <img class="carousel-slide" src="assests/resumepilot-2.png" alt="SWOT Analysis"/>
+            <img class="carousel-slide" src="assests/resumepilot-3.png" alt="ATS Validator"/>
+            <img class="carousel-slide" src="assests/resumepilot-4.png" alt="Recruiter Review"/>
+            <img class="carousel-slide" src="assests/resumepilot-5.png" alt="Skills Gap Solver"/>
+            <img class="carousel-slide" src="assests/resumepilot-6.png" alt="Resume Rewrite Guru"/>
+            <img class="carousel-slide" src="assests/resumepilot-7.png" alt="Interview Drill Co-Pilot"/>
+            <img class="carousel-slide" src="assests/resumepilot-8.png" alt="Strategic Action Plan"/>
+          </div>
+          <span class="carousel-label" id="rp-label">Executive Insights</span>
+          <button class="carousel-expand" id="rp-expand" title="Expand">⤢ Expand</button>
+          <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
+          <button class="carousel-btn next" aria-label="Next">&#8250;</button>
+          <div class="carousel-dots">
+            <div class="carousel-dot active"></div><div class="carousel-dot"></div>
+            <div class="carousel-dot"></div><div class="carousel-dot"></div>
+            <div class="carousel-dot"></div><div class="carousel-dot"></div>
+            <div class="carousel-dot"></div><div class="carousel-dot"></div>
+          </div>
+        </div>
+      </div>
+      <div class="project-body" style="padding:2rem">
+        <div class="project-tags">
+          <span class="project-tag">Python</span><span class="project-tag">React</span>
+          <span class="project-tag">LLMs</span><span class="project-tag">REST API</span>
+          <span class="project-tag">Multi-Agent</span>
+        </div>
+        <div class="project-name">ResumePilot.ai — Multi-Agent Resume Intelligence</div>
+        <p class="project-desc">Resume intelligence platform that runs 5 specialized AI agents in parallel — each acting as a different expert reviewer — and aggregates their outputs into a unified match report. Goes far beyond ATS checking by decomposing the problem into focused agents orchestrated together.</p>
+        <div class="project-modules">
+          <span class="module-tag">🔍 ATS Agent</span><span class="module-tag">🧑‍💼 Recruiter Agent</span>
+          <span class="module-tag">📊 Skills Gap Agent</span><span class="module-tag">✍️ Rewrite Agent</span>
+          <span class="module-tag">🎯 Interview Agent</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/koushik2654" class="proj-link" target="_blank">GitHub</a>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -474,6 +547,15 @@ footer{padding:2.5rem 3rem;border-top:1px solid var(--border);display:flex;justi
   </div>
 </footer>
 
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lb-close">&times;</button>
+  <button class="lb-nav lb-prev" id="lb-prev">&#8249;</button>
+  <img class="lb-img" id="lb-img" src="" alt=""/>
+  <button class="lb-nav lb-next" id="lb-next">&#8250;</button>
+  <div class="lb-label" id="lb-label"></div>
+  <div class="lb-dots" id="lb-dots"></div>
+</div>
+
 <script>
 const toggle = document.getElementById('themeToggle');
 const html = document.documentElement;
@@ -487,6 +569,79 @@ toggle.addEventListener('click', () => {
   toggle.textContent = next === 'dark' ? '☀️' : '🌙';
   localStorage.setItem('theme', next);
 });
+
+(function(){
+  const wrap = document.getElementById('resumepilot-carousel');
+  if(!wrap) return;
+  const slides = wrap.querySelector('.carousel-slides');
+  const imgs = wrap.querySelectorAll('.carousel-slide');
+  const dots = wrap.querySelectorAll('.carousel-dot');
+  const label = document.getElementById('rp-label');
+  const labels = ['Executive Insights','SWOT Analysis','ATS Validator','Recruiter Review','Skills Gap Solver','Resume Rewrite Guru','Interview Drill Co-Pilot','Strategic Action Plan'];
+  let idx = 0, timer;
+
+  function go(n){
+    idx = (n + imgs.length) % imgs.length;
+    slides.style.transform = 'translateX(-'+(idx*100)+'%)';
+    dots.forEach((d,i)=>d.classList.toggle('active',i===idx));
+    if(label) label.textContent = labels[idx];
+  }
+  wrap.querySelector('.prev').addEventListener('click',e=>{e.stopPropagation();go(idx-1);});
+  wrap.querySelector('.next').addEventListener('click',e=>{e.stopPropagation();go(idx+1);});
+  dots.forEach((d,i)=>d.addEventListener('click',()=>go(i)));
+  function start(){timer=setInterval(()=>go(idx+1),3500);}
+  function stop(){clearInterval(timer);}
+  wrap.addEventListener('mouseenter',stop);
+  wrap.addEventListener('mouseleave',start);
+  go(0); start();
+
+  // Lightbox
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lb-img');
+  const lbLabel = document.getElementById('lb-label');
+  const lbDotsWrap = document.getElementById('lb-dots');
+  let lbIdx = 0;
+
+  // Build lightbox dots
+  labels.forEach((_,i)=>{
+    const d = document.createElement('div');
+    d.className = 'lb-dot';
+    d.addEventListener('click',()=>lbGo(i));
+    lbDotsWrap.appendChild(d);
+  });
+  const lbDots = lbDotsWrap.querySelectorAll('.lb-dot');
+
+  function lbGo(n){
+    lbIdx = (n + imgs.length) % imgs.length;
+    lbImg.src = imgs[lbIdx].src;
+    lbImg.alt = imgs[lbIdx].alt;
+    lbLabel.textContent = labels[lbIdx];
+    lbDots.forEach((d,i)=>d.classList.toggle('active',i===lbIdx));
+    go(lbIdx);
+  }
+  function lbOpen(n){
+    lbGo(n);
+    lb.classList.add('open');
+    document.body.style.overflow='hidden';
+  }
+  function lbClose(){
+    lb.classList.remove('open');
+    document.body.style.overflow='';
+  }
+
+  imgs.forEach((img,i)=>img.addEventListener('click',()=>lbOpen(i)));
+  document.getElementById('rp-expand').addEventListener('click',()=>lbOpen(idx));
+  document.getElementById('lb-close').addEventListener('click',lbClose);
+  document.getElementById('lb-prev').addEventListener('click',()=>lbGo(lbIdx-1));
+  document.getElementById('lb-next').addEventListener('click',()=>lbGo(lbIdx+1));
+  lb.addEventListener('click',e=>{if(e.target===lb)lbClose();});
+  document.addEventListener('keydown',e=>{
+    if(!lb.classList.contains('open'))return;
+    if(e.key==='Escape')lbClose();
+    if(e.key==='ArrowLeft')lbGo(lbIdx-1);
+    if(e.key==='ArrowRight')lbGo(lbIdx+1);
+  });
+})();
 </script>
 </body>
 </html>
