@@ -1,10 +1,10 @@
 # Portfolio
 
-Personal portfolio website for **Venkata Koushik Ravuri** — Software Developer based in Hyderabad, India.
+Personal portfolio website for **Venkata Koushik Ravuri** — Flutter Developer based in Hyderabad, India.
 
-Currently a Software Developer at **MyClass Board** (Feb 2025–present), building the Parent Portal platform (600K+ active users) with .NET Core MVC APIs and Flutter mobile apps. Previously a Software Developer Intern at Vrikoda Solutions. B.Tech in Computer Science & Engineering from Presidency University (2020–2024).
+Currently a Software Developer at **MyClass Board** (Feb 2025–present), building Flutter apps used by 600K+ active users and helping maintain 550+ production apps. Also builds and publishes personal apps: AllEase (Play Store) and RiseUp (App Store). Previously a Software Developer Intern at Vrikoda Solutions. B.Tech in Computer Science & Engineering from Presidency University (2020–2024).
 
-## Stack
+## Stackyes
 
 Plain HTML, CSS, and JavaScript. No build step or dependencies.
 
