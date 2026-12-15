@@ -51,7 +51,7 @@ When the user says the resume changed, or replaces `Rv_Koushik_software_Engineer
 
 The page content is personal/biographical and lives directly in the HTML (no CMS or data file), so keep these facts consistent when editing `#about`, `#experience`, `#skills`, or `#projects`:
 
-- **Venkata Koushik Ravuri** — **Flutter Developer**, based in Hyderabad, India, 2+ years of experience. Open to Flutter / mobile roles. Speaks English, Telugu, Hindi, Kannada.
+- **Venkata Koushik Ravuri** — **Flutter Developer**, based in Hyderabad, India, 3 years of experience. Open to Flutter / mobile roles. Speaks English, Telugu, Hindi, Kannada.
 - **Current role**: Software Developer at **MyClass Board** (Feb 2025–present), EdTech platform (parent, teacher and transport apps). Built school bus live tracking + student boarding (background GPS); part of the native Java/Kotlin → Flutter migration; maintains 550+ production apps. Parent Portal app (600K+ active users) modules: Attendance (GraphQL real-time sync), Announcements (FCM + Firestore listeners), School Store (from scratch), Class Diary (GetX). Uses GetX/Bloc/Streams. Impact: cut GraphQL API calls by 20%, Android release time from several days to under an hour (Gradle fixes, modularisation, CI/CD). Also builds .NET Core Web APIs + stored procedures and handles store releases.
 - **Prior**: Software Developer Intern at **Vrikoda Solutions** (Jul–Dec 2024) — ASP.NET e-commerce web apps (product catalogues, customer data, order processing), API integration, bug fixes, testing.
 - **Education**: B.Tech in Computer Science & Engineering, **Presidency University**, Bengaluru (2020–2024), CGPA 7.34/10. 300+ LeetCode problems solved.
